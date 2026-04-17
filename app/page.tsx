@@ -1,20 +1,28 @@
-import Aboutme from "@/components/Aboutme";
 import Contact from "@/components/Contact";
 import Grid from "@/components/Grid";
 import Main from "@/components/Main";
+import JourneySection from "@/components/JourneySection";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
+import CursorGlow from "@/components/ui/CursorGlow";
+import ScrollProgress from "@/components/ui/ScrollProgress";
+import GradientOrbs from "@/components/ui/GradientOrbs";
+import GridBackground from "@/components/ui/GridBackground";
 import { navItems } from "@/data/NavBar";
+
 export default function Home() {
   return (
-    <main
-      className="relative bg-black-100 flex 
-    justify-center items-center flex-col overflow-hidden 
-    mx-auto sm:px-10 px-5"
-    >
-      <div className="max-w-7xl w-full">
+    <main className="relative min-h-screen bg-[#050510]">
+      {/* Ambient background layers */}
+      <GridBackground />
+      <GradientOrbs />
+      <CursorGlow />
+      <ScrollProgress />
+
+      {/* Page shell */}
+      <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-10">
         <FloatingNav navItems={navItems} />
         <Main />
-        <Aboutme />
+        <JourneySection />
         <Grid />
         <Contact />
       </div>
