@@ -32,6 +32,11 @@ const config = {
           100: "#000319",
           200: "rgba(17, 25, 40, 0.75)",
           300: "rgba(255, 255, 255, 0.125)",
+          400: "#0a0a1a",
+        },
+        cyan: {
+          DEFAULT: "#00D4FF",
+          glow: "rgba(0, 212, 255, 0.15)",
         },
         white: {
           DEFAULT: "#FFF",
@@ -86,6 +91,14 @@ const config = {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+      },
+      boxShadow: {
+        "neon-purple": "0 0 20px rgba(183, 137, 250, 0.4), 0 0 40px rgba(183, 137, 250, 0.1)",
+        "neon-cyan": "0 0 20px rgba(0, 212, 255, 0.4), 0 0 40px rgba(0, 212, 255, 0.1)",
+        glass: "0 8px 32px rgba(0, 0, 0, 0.37)",
+      },
+      fontFamily: {
+        sans: ["var(--font-geist)", "Inter", "sans-serif"],
       },
       keyframes: {
         meteor: {
